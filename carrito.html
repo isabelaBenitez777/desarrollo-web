@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Carrito – Sol y Luna</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/carritoStyle.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">SOL Y LUNA</div>
+        <nav>
+            <a href="principal.html">Catálogo</a>
+            <a href="#">Contacto</a>
+            <a href="carrito.html">Carrito</a>
+        </nav>
+    </header>
+
+    <main class="carrito-main">
+
+        <h1 class="carrito-titulo">MI CARRITO</h1>
+
+        <div class="carrito-glass" id="lista-carrito"></div>
+
+        <div class="panel-pago glass">
+            <h2>Resumen del pedido</h2>
+            <div class="total-row">
+                <span>Total a pagar:</span>
+                <strong id="total">$0</strong>
+            </div>
+            <button id="finalizar">Proceder al pago</button>
+        </div>
+
+    </main>
+    <div id="toast" class="VentanaEmergente"></div>
+<script src="javascript/carrito.js"></script>
+</body>
+</html>
